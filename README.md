@@ -9,4 +9,4 @@ Hi, my name is
                                                               
 ```
 
-I am a Computer Science student at the University of Western Australia in my third year.
+I am a Computer Science student at the University of Western Australia in my final year.
