@@ -8,5 +8,3 @@ Hi, my name is
 /_/ /_/\__,_/\__/_/ /_/\__,_/_/ /_/  /_/ /_/\__,_/\___/_/|_|  
                                                               
 ```
-
-I am a Computer Science student at the University of Western Australia in my final year.
